@@ -54,7 +54,8 @@ FIRST_PARTIES = [
 ]
 
 THIRD_PARTIES = [
-    'django_softdelete'
+    'django_softdelete',
+    'ninja_jwt',
 ]
 
 INSTALLED_APPS = INSTALLED_APPS + FIRST_PARTIES + THIRD_PARTIES
